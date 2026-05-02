@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rainier Custom Finishes LLC — Professional cabinet installation, interior finishing, trim and molding, door installation, and custom carpentry serving Federal Way, Seattle, and Bellevue, WA. Get a free estimate today." />
+  <title>Rainier Custom Finishes LLC | Cabinet Installation &amp; Interior Finishing — Federal Way, WA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black:   #0A0A0A;
+      --off:     #111111;
+      --panel:   #161616;
+      --border:  rgba(255,255,255,0.07);
+      --white:   #FFFFFF;
+      --cream:   #F5F0E8;
+      --gold:    #e8461c;
+      --gold-dk: #c73a17;
+      --gold-bg: rgba(232,70,28,0.08);
+      --dim:     rgba(255,255,255,0.45);
+      --dim2:    rgba(255,255,255,0.12);
+      --r:       10px;
+      --tr:      0.26s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E");
+      opacity: 0.5;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    img { display: block; max-width: 100%; height: auto; }
+    .icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .icon { display: block; width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .display { font-family: 'Black Han Sans', sans-serif; text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.95; }
+    .heading { font-family: 'Syne', sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em; line-height: 1.0; }
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Syne', sans-serif;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 14px 28px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      transition: all var(--tr);
+      white-space: nowrap;
+    }
+    .btn-gold { background: var(--gold); color: #fff; }
+    .btn-gold:hover { background: var(--gold-dk); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(232,70,28,0.35); }
+    .btn-outline { background: transparent; color: var(--white); border: 1.5px solid var(--dim2); }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+    .btn-outline-white { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.5); }
+    .btn-outline-white:hover { background: rgba(255,255,255,0.12); border-color: #fff; transform: translateY(-2px); }
+
+    /* ANNOUNCE */
+    .announce { background: var(--gold); padding: 9px 0; text-align: center; }
+    .announce a { font-family: 'Syne', sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #fff; }
+    .announce a:hover { opacity: 0.85; }
+
+    /* NAV */
+    nav {
+      position: sticky; top: 0; z-index: 200;
+      background: rgba(10,10,10,0.96);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: box-shadow var(--tr);
+    }
+    nav.shadow { box-shadow: 0 4px 32px rgba(0,0,0,0.6); }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 66px; padding: 0 24px;
+      max-width: 1180px; margin: 0 auto; gap: 24px;
+    }
+    .logo-wrap { display: flex; align-items: center; gap: 14px; min-width: 0; }
+    .logo-icon { width: 40px; height: 40px; background: var(--gold); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #fff; flex-shrink: 0; }
+    .logo-icon .icon { width: 22px; height: 22px; }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
+    .logo-name { font-family: 'Black Han Sans', sans-serif; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--white); white-space: nowrap; }
+    .logo-name span { color: var(--gold); }
+    .logo-sub { font-size: 0.6rem; font-weight: 500; letter-spacing: 0.13em; text-transform: uppercase; color: var(--dim); margin-top: 1px; white-space: nowrap; }
+    .nav-links { display: flex; align-items: center; gap: clamp(16px,2.2vw,28px); list-style: none; }
+    .nav-links a {
+      font-family: 'Syne', sans-serif; font-size: 0.8rem; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim);
+      transition: color var(--tr); position: relative;
+    }
+    .nav-links a::after { content: ''; position: absolute; bottom: -5px; left: 0; right: 0; height: 1.5px; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform 0.22s ease; }
+    .nav-links a:hover { color: var(--white); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+    .nav-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+    .hamburger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 6px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: var(--tr); }
+
+    /* hide nav CTA at tablet widths before full mobile breakpoint */
+    @media(max-width:960px) and (min-width:861px) { .nav-cta { display: none; } }
+
+    /* MOBILE MENU */
+    .mobile-menu { display: none; position: fixed; inset: 0; background: var(--black); z-index: 300; flex-direction: column; align-items: center; justify-content: center; gap: 32px; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-family: 'Black Han Sans', sans-serif; font-size: 2.2rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--white); transition: color var(--tr); }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-close { position: absolute; top: 20px; right: 24px; background: none; border: none; color: var(--dim); font-size: 2rem; cursor: pointer; line-height: 1; }
+    .mobile-close:hover { color: var(--white); }
+
+    /* HERO */
+    #hero { position: relative; min-height: 94vh; display: flex; align-items: center; overflow: hidden; }
+    #hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(130deg, rgba(10,10,10,0.96) 0%, rgba(10,10,10,0.88) 50%, rgba(10,10,10,0.65) 100%),
+        url('https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=1800&q=80') center / cover no-repeat;
+    }
+    #hero::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 120px; background: var(--black); clip-path: polygon(0 100%, 100% 0, 100% 100%); }
+    .hero-inner { position: relative; z-index: 2; width: 100%; padding: 120px 0 160px; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--gold-bg); border: 1px solid rgba(232,70,28,0.25);
+      border-radius: 100px; padding: 7px 16px; margin-bottom: 32px;
+    }
+    .hero-badge span { font-family: 'Syne', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+    .hero-badge-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); animation: pulse 2s infinite; }
+    @keyframes pulse { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:0.5;transform:scale(0.8);} }
+    .hero-title { font-size: clamp(3.2rem, 8.5vw, 7.5rem); color: var(--white); margin-bottom: 8px; }
+    .hero-title .gold { color: var(--gold); }
+    .hero-sub { font-family: 'Syne', sans-serif; font-size: clamp(1rem, 2.5vw, 1.35rem); font-weight: 500; color: var(--dim); max-width: 560px; margin: 20px 0 32px; line-height: 1.6; }
+    .hero-demo-note { font-family: 'Syne', sans-serif; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.25); margin-bottom: 32px; }
+    .hero-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .hero-badges { display: flex; align-items: center; gap: 24px; margin-top: 60px; padding-top: 40px; border-top: 1px solid var(--border); flex-wrap: wrap; }
+    .hbadge { display: flex; align-items: center; gap: 10px; }
+    .hbadge-icon { width: 36px; height: 36px; background: var(--gold-bg); border: 1px solid rgba(232,70,28,0.2); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--gold); flex-shrink: 0; }
+    .hbadge-icon .icon { width: 18px; height: 18px; }
+    .hbadge-text { font-family: 'Syne', sans-serif; font-size: 0.8rem; font-weight: 600; color: rgba(255,255,255,0.65); line-height: 1.3; }
+
+    /* MARQUEE */
+    .marquee-wrap { background: var(--gold); overflow: hidden; padding: 12px 0; }
+    .marquee-track { display: flex; gap: 0; animation: marquee 22s linear infinite; width: max-content; }
+    .marquee-track:hover { animation-play-state: paused; }
+    @keyframes marquee { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
+    .marquee-item { display: inline-flex; align-items: center; gap: 16px; padding: 0 28px; white-space: nowrap; }
+    .marquee-text { font-family: 'Black Han Sans', sans-serif; font-size: 0.88rem; letter-spacing: 0.1em; text-transform: uppercase; color: #fff; }
+    .marquee-icon { color: rgba(255,255,255,0.65); flex-shrink: 0; }
+    .marquee-icon .icon { width: 12px; height: 12px; fill: currentColor; stroke: currentColor; }
+
+    /* ABOUT */
+    #about { padding: 110px 0; background: var(--off); position: relative; overflow: hidden; }
+    #about::before { content: 'R'; position: absolute; right: -30px; top: 50%; transform: translateY(-50%); font-family: 'Black Han Sans', sans-serif; font-size: 28rem; color: rgba(255,255,255,0.02); letter-spacing: -0.05em; pointer-events: none; line-height: 1; user-select: none; }
+    .about-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; position: relative; z-index: 1; }
+    .about-img-stack { position: relative; }
+    .about-img-main { border-radius: 12px; overflow: hidden; aspect-ratio: 4/3; background: var(--panel); }
+    .about-img-main img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+    .about-img-main:hover img { transform: scale(1.04); }
+    .about-content .label { margin-bottom: 16px; display: block; }
+    .about-heading { font-size: clamp(2rem, 4vw, 3rem); color: var(--white); margin-bottom: 20px; }
+    .about-text { font-size: 0.97rem; color: var(--dim); line-height: 1.9; margin-bottom: 16px; }
+    .about-highlight { background: var(--gold-bg); border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; padding: 16px 20px; margin: 24px 0 32px; font-size: 0.92rem; color: rgba(255,255,255,0.75); font-style: italic; line-height: 1.7; }
+
+    /* SERVICES */
+    #services { padding: 110px 0; background: var(--black); }
+    .section-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 56px; gap: 20px; flex-wrap: wrap; }
+    .section-header-left .label { display: block; margin-bottom: 12px; }
+    .section-h { font-size: clamp(2rem, 4.5vw, 3.2rem); color: var(--white); }
+    .section-h .gold { color: var(--gold); }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+    .svc-card { background: var(--panel); padding: 42px 32px; position: relative; overflow: hidden; transition: background var(--tr); cursor: default; }
+    .svc-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: transparent; transition: background var(--tr); }
+    .svc-card:hover { background: #1A1A1A; }
+    .svc-card:hover::before { background: var(--gold); }
+    .svc-bg-num { position: absolute; bottom: -10px; right: 10px; font-family: 'Black Han Sans', sans-serif; font-size: 6rem; color: rgba(255,255,255,0.03); line-height: 1; pointer-events: none; transition: color var(--tr); user-select: none; }
+    .svc-card:hover .svc-bg-num { color: rgba(232,70,28,0.06); }
+    .svc-icon-wrap { width: 52px; height: 52px; background: var(--gold-bg); border: 1px solid rgba(232,70,28,0.2); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--gold); margin-bottom: 22px; transition: background var(--tr), border-color var(--tr), color var(--tr); }
+    .svc-card:hover .svc-icon-wrap { background: var(--gold); border-color: var(--gold); }
+    .svc-card:hover .svc-icon-wrap { color: #fff; }
+    .svc-icon-wrap .icon { width: 25px; height: 25px; }
+    .svc-name { font-family: 'Syne', sans-serif; font-size: 1.05rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--white); margin-bottom: 12px; }
+    .svc-desc { font-size: 0.88rem; color: var(--dim); line-height: 1.8; }
+
+    /* STATS */
+    .stats-strip { background: var(--gold); padding: 0; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .stat-item { padding: 36px 22px; text-align: center; border-right: 1px solid rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center; }
+    .stat-item:last-child { border-right: none; }
+    .stat-num { font-family: 'Black Han Sans', sans-serif; font-size: clamp(0.92rem, 1.7vw, 1.12rem); color: #fff; line-height: 1.2; letter-spacing: 0.04em; }
+    .stat-label { font-family: 'Syne', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.7); }
+
+    /* WHY */
+    #why { padding: 110px 0; background: var(--off); }
+    .why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; margin-top: 56px; }
+    .why-card { background: var(--panel); padding: 40px 36px; position: relative; overflow: hidden; transition: background var(--tr); }
+    .why-card:hover { background: #1C1C1C; }
+    .why-num { font-family: 'Black Han Sans', sans-serif; font-size: 5rem; color: rgba(232,70,28,0.08); position: absolute; top: 16px; right: 20px; line-height: 1; pointer-events: none; user-select: none; transition: color var(--tr); }
+    .why-card:hover .why-num { color: rgba(232,70,28,0.14); }
+    .why-lbl { font-family: 'Syne', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; display: block; }
+    .why-title { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--white); margin-bottom: 12px; }
+    .why-text { font-size: 0.9rem; color: var(--dim); line-height: 1.8; }
+
+    /* PROCESS */
+    #process { padding: 110px 0; background: var(--black); }
+    .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 56px; position: relative; }
+    .process-steps::before { content: ''; position: absolute; top: 35px; left: calc(12.5% + 2px); right: calc(12.5% + 2px); height: 1px; background: linear-gradient(90deg, var(--gold) 0%, rgba(232,70,28,0.1) 100%); }
+    .p-step { text-align: center; padding: 0 20px; position: relative; z-index: 1; }
+    .p-step-circle { width: 70px; height: 70px; border-radius: 50%; background: var(--black); border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-family: 'Black Han Sans', sans-serif; font-size: 1.3rem; color: var(--dim); transition: all var(--tr); }
+    .p-step:hover .p-step-circle { border-color: var(--gold); color: var(--gold); background: var(--gold-bg); }
+    .p-step-title { font-family: 'Syne', sans-serif; font-size: 0.88rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--white); margin-bottom: 10px; }
+    .p-step-desc { font-size: 0.83rem; color: var(--dim); line-height: 1.7; }
+
+    /* REVIEWS */
+    #reviews { padding: 110px 0; background: var(--off); }
+    .review-placeholder { background: var(--gold); border-radius: var(--r); padding: 60px 48px; text-align: center; margin-top: 56px; }
+    .review-placeholder-stars { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 20px; color: #fff; }
+    .review-placeholder-stars .icon { width: 20px; height: 20px; fill: currentColor; stroke: currentColor; }
+    .review-placeholder-text { font-size: 1.05rem; color: rgba(255,255,255,0.88); line-height: 1.8; max-width: 580px; margin: 0 auto 32px; font-style: italic; }
+    .review-placeholder-sub { font-family: 'Syne', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 28px; }
+
+    /* QUOTE */
+    #quote { padding: 110px 0; background: var(--black); }
+    .quote-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .quote-left .label { display: block; margin-bottom: 16px; }
+    .quote-heading { font-size: clamp(2.2rem, 4.5vw, 3.5rem); color: var(--white); margin-bottom: 18px; }
+    .quote-heading .gold { color: var(--gold); }
+    .quote-sub { font-size: 0.95rem; color: var(--dim); line-height: 1.85; margin-bottom: 40px; }
+    .contact-items { display: flex; flex-direction: column; gap: 14px; }
+    .contact-item { display: flex; align-items: center; gap: 16px; padding: 18px 20px; background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: var(--r); transition: border-left-color var(--tr); }
+    .contact-item:hover { border-left-color: var(--white); }
+    .contact-icon { width: 24px; height: 24px; color: var(--gold); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .contact-icon .icon { width: 21px; height: 21px; }
+    .contact-clabel { font-family: 'Syne', sans-serif; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 2px; }
+    .contact-val { font-size: 0.97rem; font-weight: 600; color: var(--white); }
+    .contact-val a:hover { color: var(--gold); transition: color var(--tr); }
+    .quote-form { background: var(--panel); border: 1px solid var(--border); border-top: 3px solid var(--gold); border-radius: var(--r); padding: 44px 36px; }
+    .form-title { font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--white); margin-bottom: 28px; }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fg { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+    .fg.full { grid-column: 1 / -1; }
+    label { font-family: 'Syne', sans-serif; font-size: 0.65rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.35); }
+    input, select, textarea { background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 6px; padding: 12px 16px; color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 0.9rem; width: 100%; outline: none; transition: border-color var(--tr), box-shadow var(--tr); }
+    input::placeholder, textarea::placeholder { color: rgba(255,255,255,0.15); }
+    input:focus, select:focus, textarea:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(232,70,28,0.12); }
+    select option { background: #111; color: #fff; }
+    textarea { resize: vertical; min-height: 100px; }
+    .form-submit { margin-top: 8px; }
+    .form-submit .btn { width: 100%; font-size: 0.85rem; padding: 15px; }
+    .form-note { text-align: center; margin-top: 10px; font-size: 0.72rem; color: rgba(255,255,255,0.2); }
+
+    /* FOOTER */
+    footer { background: #050505; border-top: 1px solid var(--border); padding: 70px 0 32px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 60px; margin-bottom: 52px; }
+    .footer-desc { font-size: 0.87rem; color: rgba(255,255,255,0.3); line-height: 1.9; margin-top: 18px; max-width: 300px; }
+    .footer-heading { font-family: 'Syne', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+    .footer-links a { font-size: 0.87rem; color: rgba(255,255,255,0.35); transition: color var(--tr); }
+    .footer-links a:hover { color: var(--white); }
+    .footer-contacts { list-style: none; display: flex; flex-direction: column; gap: 11px; }
+    .footer-contacts li { font-size: 0.87rem; color: rgba(255,255,255,0.35); display: flex; gap: 8px; }
+    .footer-contacts a { color: rgba(255,255,255,0.35); transition: color var(--tr); }
+    .footer-contacts a:hover { color: var(--gold); }
+    .footer-bottom { display: flex; align-items: center; justify-content: space-between; padding-top: 28px; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 12px; }
+    .footer-copy { font-size: 0.78rem; color: rgba(255,255,255,0.2); }
+    .footer-lic { display: flex; align-items: center; gap: 8px; font-size: 0.78rem; color: rgba(255,255,255,0.2); }
+    .footer-lic-dot { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 8px #4ade80; }
+
+    /* FLOATING */
+    .floating-cta { position: fixed; bottom: 24px; right: 24px; z-index: 150; display: none; }
+    .floating-cta.visible { display: block; }
+    .floating-cta .btn { border-radius: 100px; box-shadow: 0 8px 28px rgba(232,70,28,0.4); }
+
+    /* REVEAL */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22,0.61,0.36,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .rd1{transition-delay:0.1s;} .rd2{transition-delay:0.2s;} .rd3{transition-delay:0.3s;} .rd4{transition-delay:0.4s;}
+
+    /* RESPONSIVE */
+    @media(max-width:1024px){
+      .services-grid{grid-template-columns:repeat(2,1fr);}
+      .stats-grid{grid-template-columns:repeat(2,1fr);}
+      .stat-item:nth-child(2){border-right:none;}
+      .footer-grid{grid-template-columns:1fr 1fr;}
+      .footer-grid>*:first-child{grid-column:1/-1;}
+    }
+    @media(max-width:860px){
+      .nav-links{display:none;}
+      .hamburger{display:flex;}
+      .about-inner{grid-template-columns:1fr;gap:60px;}
+      .why-grid{grid-template-columns:1fr;}
+      .process-steps{grid-template-columns:repeat(2,1fr);gap:36px;}
+      .process-steps::before{display:none;}
+      .quote-inner{grid-template-columns:1fr;gap:50px;}
+      .review-placeholder{padding:40px 28px;}
+    }
+    @media(max-width:600px){
+      .services-grid{grid-template-columns:1fr;}
+      .stats-grid{grid-template-columns:1fr;}
+      .stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.12);padding:24px 20px;}
+      .stat-item:last-child{border-bottom:none;}
+      .process-steps{grid-template-columns:1fr;}
+      .form-row-2{grid-template-columns:1fr;}
+      .quote-form{padding:28px 20px;}
+      .footer-grid{grid-template-columns:1fr;}
+      .footer-grid>*:first-child{grid-column:auto;}
+      .hero-actions{flex-direction:column;}
+      .hero-actions .btn{width:100%;justify-content:center;}
+      .review-placeholder{padding:32px 20px;}
+    }
+  </style>
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-hammer" viewBox="0 0 24 24">
+      <path d="m14 5 5 5" />
+      <path d="m12 7 5 5" />
+      <path d="M4 4h4l10 10-4 4L4 8V4Z" />
+      <path d="m14 18-7 3-3-3 8-8" />
+    </symbol>
+    <symbol id="icon-shield-check" viewBox="0 0 24 24">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+      <path d="m9 12 2 2 4-4" />
+    </symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24">
+      <path d="m3 11 9-8 9 8" />
+      <path d="M5 10v10h14V10" />
+      <path d="M9 20v-6h6v6" />
+    </symbol>
+    <symbol id="icon-message" viewBox="0 0 24 24">
+      <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z" />
+      <path d="M8 9h8" />
+      <path d="M8 13h5" />
+    </symbol>
+    <symbol id="icon-cabinet" viewBox="0 0 24 24">
+      <rect x="4" y="3" width="16" height="18" rx="2" />
+      <path d="M4 11h16" />
+      <path d="M12 3v18" />
+      <path d="M9 7h.01" />
+      <path d="M15 15h.01" />
+    </symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24">
+      <path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" />
+      <path d="M5 3v4" />
+      <path d="M3 5h4" />
+      <path d="M19 17v4" />
+      <path d="M17 19h4" />
+    </symbol>
+    <symbol id="icon-ruler" viewBox="0 0 24 24">
+      <path d="M4 16 16 4l4 4L8 20l-4-4Z" />
+      <path d="m14 6 4 4" />
+      <path d="m11 9 2 2" />
+      <path d="m8 12 2 2" />
+    </symbol>
+    <symbol id="icon-door" viewBox="0 0 24 24">
+      <path d="M6 21V3h12v18" />
+      <path d="M10 12h.01" />
+      <path d="M3 21h18" />
+    </symbol>
+    <symbol id="icon-building" viewBox="0 0 24 24">
+      <rect x="4" y="3" width="16" height="18" rx="2" />
+      <path d="M8 7h.01" />
+      <path d="M12 7h.01" />
+      <path d="M16 7h.01" />
+      <path d="M8 11h.01" />
+      <path d="M12 11h.01" />
+      <path d="M16 11h.01" />
+      <path d="M9 21v-5h6v5" />
+    </symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.15 12.8 19.8 19.8 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.9.32 1.77.59 2.61a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.47-1.11a2 2 0 0 1 2.11-.45c.84.27 1.71.47 2.61.59A2 2 0 0 1 22 16.92Z" />
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="m3 7 9 6 9-6" />
+    </symbol>
+    <symbol id="icon-map-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="3" />
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21 7 14.2 2 9.3l6.9-1L12 2Z" />
+    </symbol>
+  </svg>
+
+  <div class="floating-cta" id="floatingCta">
+    <a href="#quote" class="btn btn-gold">Estimate</a>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">&times;</button>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#process" onclick="closeMobile()">Process</a>
+    <a href="#quote" onclick="closeMobile()">Contact</a>
+    <a href="#quote" class="btn btn-gold" onclick="closeMobile()" style="margin-top:8px;">Request Estimate</a>
+  </div>
+
+  <div class="announce">
+    <a href="#quote">Demo Website Preview for Rainier Custom Finishes</a>
+  </div>
+
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo-wrap">
+        <div class="logo-icon"><svg class="icon" aria-hidden="true"><use href="#icon-hammer"></use></svg></div>
+        <div class="logo-text">
+          <div class="logo-name">Rainier <span>Custom</span></div>
+          <div class="logo-sub">Custom Finishes LLC</div>
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="#quote" class="btn btn-gold nav-cta" style="padding:10px 22px;font-size:0.76rem;">Estimate</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          <span>Serving Federal Way, Seattle &amp; Bellevue</span>
+        </div>
+        <h1 class="display hero-title">Built to Last.<br /><span class="gold">Finished to Impress.</span></h1>
+        <p class="hero-sub">Family-owned cabinet installation and interior finishing specialists. Professional craftsmanship for residential homes, luxury properties, and commercial spaces across the greater Seattle area.</p>
+        <p class="hero-demo-note">Demo Preview &bull; Contact details hidden</p>
+        <div class="hero-actions">
+          <a href="#quote" class="btn btn-gold" style="font-size:0.88rem;padding:16px 36px;">Request Estimate</a>
+          <a href="#services" class="btn btn-outline-white" style="font-size:0.88rem;padding:16px 36px;">View Services</a>
+        </div>
+        <div class="hero-badges">
+          <div class="hbadge"><div class="hbadge-icon"><svg class="icon" aria-hidden="true"><use href="#icon-shield-check"></use></svg></div><div class="hbadge-text">Family<br />Owned</div></div>
+          <div class="hbadge"><div class="hbadge-icon"><svg class="icon" aria-hidden="true"><use href="#icon-home"></use></svg></div><div class="hbadge-text">Residential &amp;<br />Commercial</div></div>
+          <div class="hbadge"><div class="hbadge-icon"><svg class="icon" aria-hidden="true"><use href="#icon-message"></use></svg></div><div class="hbadge-text">Free<br />Estimates</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Cabinet Installation</span></div>
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Interior Finishing</span></div>
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Trim &amp; Molding</span></div>
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Free Estimates</span></div>
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Cabinet Installation</span></div>
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Interior Finishing</span></div>
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Trim &amp; Molding</span></div>
+      <div class="marquee-item"><span class="marquee-icon"><svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg></span><span class="marquee-text">Free Estimates</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-img-stack reveal">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=700&q=80" alt="Custom cabinet installation — Rainier Custom Finishes LLC" loading="lazy" />
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="label reveal">Our Story</span>
+          <h2 class="heading about-heading reveal rd1">Family Owned.<br />Built on Craftsmanship.</h2>
+          <p class="about-text reveal rd2">Rainier Custom Finishes LLC is a family-owned contractor based in Federal Way, WA, specializing in professional cabinet installation and interior finishing. We serve homeowners, property managers, and commercial clients throughout Federal Way, Seattle, and Bellevue.</p>
+          <p class="about-text reveal rd2">From precision cabinet installs and custom carpentry to trim, molding, and door installation — we approach every project with the attention to detail it deserves. Our clients trust us because we treat every space like it's our own.</p>
+          <blockquote class="about-highlight reveal rd3">"Built to Last. Finished to Impress." — that's not just a tagline. It's the standard we hold ourselves to on every single job, from a single door installation to a full custom cabinet build-out.</blockquote>
+          <a href="#quote" class="btn btn-gold reveal rd4">Get Your Free Estimate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header-left">
+          <span class="label reveal">What We Do</span>
+          <h2 class="heading section-h reveal rd1">Our <span class="gold">Services</span></h2>
+        </div>
+        <a href="#quote" class="btn btn-outline reveal rd2" style="padding:13px 26px;font-size:0.78rem;">Get a Quote</a>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card reveal"><span class="svc-bg-num">01</span><div class="svc-icon-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-cabinet"></use></svg></div><div class="svc-name">Cabinet Installation</div><p class="svc-desc">Precision cabinet installation for kitchens, bathrooms, laundry rooms, and custom built-ins. Every cabinet level, secured, and finished to perfection.</p></div>
+        <div class="svc-card reveal rd1"><span class="svc-bg-num">02</span><div class="svc-icon-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-sparkle"></use></svg></div><div class="svc-name">Interior Finishing</div><p class="svc-desc">Complete interior finishing services that bring spaces to a polished, move-in-ready condition. We handle the details that make the difference between good and exceptional.</p></div>
+        <div class="svc-card reveal rd2"><span class="svc-bg-num">03</span><div class="svc-icon-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-ruler"></use></svg></div><div class="svc-name">Trim &amp; Molding</div><p class="svc-desc">Crown molding, baseboard, casing, and custom trim installed with precision. Clean corners, tight joints, and a finish that elevates any room.</p></div>
+        <div class="svc-card reveal"><span class="svc-bg-num">04</span><div class="svc-icon-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-door"></use></svg></div><div class="svc-name">Door Installation</div><p class="svc-desc">Interior and exterior door installation done right — properly hung, aligned, and trimmed. Pre-hung doors, barn doors, pocket doors, and custom surrounds.</p></div>
+        <div class="svc-card reveal rd1"><span class="svc-bg-num">05</span><div class="svc-icon-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-hammer"></use></svg></div><div class="svc-name">Custom Carpentry</div><p class="svc-desc">Built-in shelving, entertainment centers, custom millwork, and specialty woodwork — built to your exact specifications and vision.</p></div>
+        <div class="svc-card reveal rd2"><span class="svc-bg-num">06</span><div class="svc-icon-wrap"><svg class="icon" aria-hidden="true"><use href="#icon-building"></use></svg></div><div class="svc-name">Commercial &amp; Property Services</div><p class="svc-desc">Serving property managers and commercial clients with the same care we bring to every residential project. On schedule, on budget, done right.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-strip">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item"><div class="stat-num">Cabinet Installation</div></div>
+        <div class="stat-item"><div class="stat-num">Interior Finishing</div></div>
+        <div class="stat-item"><div class="stat-num">Trim &amp; Molding</div></div>
+        <div class="stat-item"><div class="stat-num">Free Estimates</div></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="why">
+    <div class="container">
+      <div style="text-align:center;max-width:580px;margin:0 auto;">
+        <span class="label reveal" style="display:block;margin-bottom:14px;">Why Choose Us</span>
+        <h2 class="heading section-h reveal rd1" style="margin-bottom:12px;">What Sets <span class="gold">Rainier</span> Apart</h2>
+        <p class="reveal rd2" style="font-size:0.95rem;color:var(--dim);">We didn't start this company to be average. Every project gets our full attention from the first call to the final walkthrough.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal"><span class="why-num">01</span><span class="why-lbl">Craftsmanship</span><div class="why-title">Precision in Every Detail</div><p class="why-text">From cabinet alignment to the final trim cut, we sweat the small stuff so you don't have to. Our work reflects the kind of quality that holds up long after we leave the jobsite.</p></div>
+        <div class="why-card reveal rd1"><span class="why-num">02</span><span class="why-lbl">Communication</span><div class="why-title">Honest &amp; Up Front</div><p class="why-text">We tell you what needs to be done, what it costs, and how long it takes — before work begins. No surprises, no hidden fees, no runaround.</p></div>
+        <div class="why-card reveal rd2"><span class="why-num">03</span><span class="why-lbl">Reliability</span><div class="why-title">We Show Up. We Deliver.</div><p class="why-text">On-time arrival, clean job sites, and projects completed as promised. When we commit to a schedule, we honor it — your time is as valuable as the finished result.</p></div>
+        <div class="why-card reveal rd3"><span class="why-num">04</span><span class="why-lbl">Trust</span><div class="why-title">Family-Owned, Community-Focused</div><p class="why-text">As a family-owned business, our reputation is everything. We serve Federal Way, Seattle, and Bellevue with the same integrity we'd bring to our own home.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="container">
+      <div style="text-align:center;max-width:540px;margin:0 auto;">
+        <span class="label reveal" style="display:block;margin-bottom:14px;">How It Works</span>
+        <h2 class="heading section-h reveal rd1" style="margin-bottom:12px;">Simple Process.<br /><span class="gold">Serious Results.</span></h2>
+        <p class="reveal rd2" style="font-size:0.92rem;color:var(--dim);">Getting started is easy. We handle everything from estimate to final walkthrough.</p>
+      </div>
+      <div class="process-steps">
+        <div class="p-step reveal"><div class="p-step-circle">01</div><div class="p-step-title">Free Consultation</div><p class="p-step-desc">Reach out or fill out the form. We assess your project at zero cost and zero pressure.</p></div>
+        <div class="p-step reveal rd1"><div class="p-step-circle">02</div><div class="p-step-title">Detailed Estimate</div><p class="p-step-desc">Clear, itemized quote. You know exactly what you're paying for before any work begins.</p></div>
+        <div class="p-step reveal rd2"><div class="p-step-circle">03</div><div class="p-step-title">Expert Installation</div><p class="p-step-desc">We show up on time, work clean, and deliver results that exceed your expectations.</p></div>
+        <div class="p-step reveal rd3"><div class="p-step-circle">04</div><div class="p-step-title">Final Walkthrough</div><p class="p-step-desc">We walk through every detail together. You sign off only when you're completely satisfied.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container">
+      <div style="text-align:center;max-width:560px;margin:0 auto;">
+        <span class="label reveal" style="display:block;margin-bottom:14px;">Customer Reviews</span>
+        <h2 class="heading section-h reveal rd1" style="margin-bottom:12px;">What Our <span class="gold">Clients</span> Say</h2>
+        <p class="reveal rd2" style="font-size:0.92rem;color:var(--dim);">Serving Federal Way, Seattle, and Bellevue with pride.</p>
+      </div>
+      <div class="review-placeholder reveal rd1">
+        <div class="review-placeholder-stars">
+          <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+          <svg class="icon" aria-hidden="true"><use href="#icon-star"></use></svg>
+        </div>
+        <p class="review-placeholder-text">This demo section can be replaced with real customer reviews once available.</p>
+        <div class="review-placeholder-sub">Rainier Custom Finishes LLC &mdash; Federal Way, WA</div>
+        <a href="#quote" class="btn" style="background:rgba(255,255,255,0.15);color:#fff;border:1.5px solid rgba(255,255,255,0.3);">Add Reviews Later</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="container">
+      <div class="quote-inner">
+        <div class="quote-left">
+          <span class="label reveal">Get Started</span>
+          <h2 class="display quote-heading reveal rd1">Request a<br /><span class="gold">Free Estimate</span></h2>
+          <p class="quote-sub reveal rd2">Ready to get started? Fill out the form and we'll be in touch to discuss your project.</p>
+          <div class="contact-items reveal rd3">
+            <div class="contact-item"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg></span><div><div class="contact-clabel">Call or Text</div><div class="contact-val">Contact Through Demo</div></div></div>
+            <div class="contact-item"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg></span><div><div class="contact-clabel">Email</div><div class="contact-val">Demo Inquiry Only</div></div></div>
+            <div class="contact-item"><span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#icon-map-pin"></use></svg></span><div><div class="contact-clabel">Service Areas</div><div class="contact-val">Federal Way &middot; Seattle &middot; Bellevue, WA</div></div></div>
+          </div>
+        </div>
+        <div class="quote-form reveal rd2">
+          <div class="form-title">Demo Estimate Form</div>
+          <form onsubmit="handleSubmit(event)">
+            <div class="form-row-2">
+              <div class="fg"><label for="fn">First Name</label><input type="text" id="fn" placeholder="John" required /></div>
+              <div class="fg"><label for="ln">Last Name</label><input type="text" id="ln" placeholder="Smith" required /></div>
+            </div>
+            <div class="form-row-2">
+              <div class="fg"><label for="ph">Phone *</label><input type="tel" id="ph" placeholder="Contact Through Demo" required /></div>
+              <div class="fg"><label for="em">Email</label><input type="email" id="em" placeholder="Demo Inquiry Only" /></div>
+            </div>
+            <div class="fg full">
+              <label for="svc">Service Needed *</label>
+              <select id="svc" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option>Cabinet Installation</option>
+                <option>Interior Finishing</option>
+                <option>Trim &amp; Molding</option>
+                <option>Door Installation</option>
+                <option>Custom Carpentry</option>
+                <option>Commercial / Property Services</option>
+                <option>Multiple Services</option>
+                <option>Not Sure — Need Estimate</option>
+              </select>
+            </div>
+            <div class="fg full"><label for="addr">Property Address or City</label><input type="text" id="addr" placeholder="Federal Way, Seattle, or Bellevue, WA" /></div>
+            <div class="fg full"><label for="msg">Project Details</label><textarea id="msg" placeholder="Tell us about your project, timeline, or any questions..."></textarea></div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-gold">
+                Submit Demo Request
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <p class="form-note">This demo form is for preview purposes only. Final contact routing can be connected before launch.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo-wrap">
+            <div class="logo-icon"><svg class="icon" aria-hidden="true"><use href="#icon-hammer"></use></svg></div>
+            <div class="logo-text">
+              <div class="logo-name">Rainier <span>Custom</span></div>
+              <div class="logo-sub">Custom Finishes LLC</div>
+            </div>
+          </div>
+          <p class="footer-desc">Family-owned cabinet installation and interior finishing specialists serving Federal Way, Seattle, and Bellevue. Built to Last. Finished to Impress.</p>
+        </div>
+        <div>
+          <div class="footer-heading">Services</div>
+          <ul class="footer-links">
+            <li><a href="#services">Cabinet Installation</a></li>
+            <li><a href="#services">Interior Finishing</a></li>
+            <li><a href="#services">Trim &amp; Molding</a></li>
+            <li><a href="#services">Door Installation</a></li>
+            <li><a href="#services">Custom Carpentry</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Contact</div>
+          <ul class="footer-contacts">
+            <li>Contact details hidden for demo</li>
+            <li>Service Area: Federal Way, Seattle, Bellevue, WA</li>
+            <li style="color:rgba(255,255,255,0.2);font-style:italic;">Final contact info can be connected before launch.</li>
+          </ul>
+          <div style="margin-top:24px;"><a href="#quote" class="btn btn-outline" style="padding:11px 22px;font-size:0.76rem;">Get Free Estimate</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">&copy; 2026 Rainier Custom Finishes LLC. All rights reserved.</div>
+        <div class="footer-lic"><span class="footer-lic-dot"></span>Licensed &amp; Insured &middot; Federal Way, Seattle &amp; Bellevue, WA</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navbar=document.getElementById('navbar');
+    const floatingCta=document.getElementById('floatingCta');
+    const heroEl=document.getElementById('hero');
+    window.addEventListener('scroll',()=>{
+      navbar.classList.toggle('shadow',window.scrollY>10);
+      floatingCta.classList.toggle('visible',heroEl.getBoundingClientRect().bottom<0);
+    },{passive:true});
+
+    const hamburger=document.getElementById('hamburger');
+    const mobileMenu=document.getElementById('mobileMenu');
+    const mobileClose=document.getElementById('mobileClose');
+    hamburger.addEventListener('click',()=>{mobileMenu.classList.add('open');document.body.style.overflow='hidden';});
+    mobileClose.addEventListener('click',closeMobile);
+    mobileMenu.addEventListener('click',e=>{if(e.target===mobileMenu)closeMobile();});
+    function closeMobile(){mobileMenu.classList.remove('open');document.body.style.overflow='';}
+
+    const obs=new IntersectionObserver(entries=>{
+      entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target);}});
+    },{threshold:0.08,rootMargin:'0px 0px -30px 0px'});
+    document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const btn=e.target.querySelector('button[type="submit"]');
+      const orig=btn.innerHTML;
+      btn.innerHTML='Sending...';btn.disabled=true;
+      setTimeout(()=>{
+        btn.innerHTML='&#10003; Demo submission received.';
+        btn.style.background='#22c55e';
+        e.target.reset();
+        setTimeout(()=>{btn.innerHTML=orig;btn.style.background='';btn.disabled=false;},5000);
+      },1200);
+    }
+  </script>
+</body>
+</html>
